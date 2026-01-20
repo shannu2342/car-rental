@@ -1,0 +1,20 @@
+{
+  "car1": {
+    "file": "Assets/car1/unsplash_camry.jpg",
+    "alt_file": "Assets/car1/camry_alt.jpg",
+    "dashboard": "Assets/car1/dashboard_camry.jpg",
+    "thumbnail": "Assets/car1/thumb_unsplash_camry.jpg",
+    "caption": "Close-up of a black Toyota hood",
+    "credit": "Titi Iaru / Unsplash",
+    "source": "https://unsplash.com/photos/rWCW93par4c"
+  },
+  "car2": {
+    "file": "Assets/car2/unsplash_audi.jpg",
+    "alt_file": "Assets/car2/audi_alt.jpg",
+    "dashboard": "Assets/car2/dashboard_audi.jpg",
+    "thumbnail": "Assets/car2/thumb_unsplash_audi.jpg",
+    "caption": "White car parked on the side of a road",
+    "credit": "Olivie Zemanova / Unsplash",
+    "source": "https://unsplash.com/photos/qxkORvZy4ok"
+  }
+}
